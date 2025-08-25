@@ -777,7 +777,7 @@ window.addEventListener('DOMContentLoaded', () => {
   gsap.set('.firma', { opacity: 0.7, y: 18 });
   positionPapel3d();
   if (isMobile()) {
-    document.getElementById('subtitle').textContent = "Toca la carta para abrirla";
+    document.getElementById('subtitle').textContent = "Haz click en la cartita para abrirla";
   }
   // Mostrar loading y ocultar carta hasta terminar
   const loading = document.getElementById('loadingMama');
@@ -862,4 +862,5 @@ document.addEventListener('keydown', (e) => {
 // Instrucción móvil
 function isMobile() {
   return /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
+
 }
